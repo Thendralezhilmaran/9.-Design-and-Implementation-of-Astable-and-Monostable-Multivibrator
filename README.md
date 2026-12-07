@@ -77,11 +77,26 @@ RA=7.2KΩ, RB= 3.6KΩ
 
   **CIRCUIT DIAGRAM**
 
+  <img width="448" height="277" alt="image" src="https://github.com/user-attachments/assets/fb12a26e-32e9-4bfa-96d5-feab3803e5ee" />
+
+
 
   **MODEL GRAPH:**
 
+  <img width="467" height="443" alt="image" src="https://github.com/user-attachments/assets/ed739fcc-800a-4548-a779-c4e741617c4c" />
+
+  <img width="869" height="1279" alt="image" src="https://github.com/user-attachments/assets/1e0ddbdc-9036-4910-bb92-88a3f67bacf3" />
+
+
+
 
   **TABULATION:**
+
+  <img width="455" height="211" alt="image" src="https://github.com/user-attachments/assets/7c038c66-ca5c-4ba5-a0f0-133cfb5157e0" />
+
+  <img width="397" height="512" alt="image" src="https://github.com/user-attachments/assets/532e2a57-f504-41b2-963c-21e62c1a07f1" />
+
+
  
 
 
